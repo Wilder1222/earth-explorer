@@ -1,0 +1,16 @@
+{
+  "mossShade": "#38532e",
+  "mossLight": "#a4b76a",
+  "graniteShade": "#59605d",
+  "graniteFace": "#928474",
+  "graniteEdge": "#c6baa5",
+  "snow": "#edece2",
+  "deepWater": "#16566c",
+  "shallowWater": "#53a6a2",
+  "foam": "#dbece2",
+  "soilShade": "#39312c",
+  "soilEdge": "#8f765b",
+  "keyLight": "#ffebd1",
+  "skyFill": "#e4edf1",
+  "bounce": "#b5a28a"
+}

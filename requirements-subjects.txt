@@ -1,0 +1,4 @@
+-r requirements-dev.txt
+pycolmap==4.2.1
+onnxruntime==1.32.0
+pyproj==3.8.0

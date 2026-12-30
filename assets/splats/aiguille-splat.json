@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "format": "SPZ v2",
+  "training": "Blender multi-view RGB-alpha, Brush 0.3.0",
+  "steps": 2800,
+  "anchor": [
+    6.8875,
+    45.8789
+  ],
+  "region": [
+    6.844,
+    45.84,
+    6.933,
+    45.909
+  ],
+  "file": "aiguille-ridge.spz",
+  "count": 15804,
+  "sourceCount": 19278,
+  "bytes": 256153,
+  "sha256": "8ecf080bb20479d25488e22da0c6fb12a700075c24aa219d632bfc7c22416575",
+  "sourcePlySha256": "202d5baf9c27632ac93a114b6db2f68524c19218e769413a3349c31cd4b29600",
+  "axes": "scene x east, y up, z south; scene units, local to landmark",
+  "bounds": [
+    [
+      -0.15521281643917686,
+      -0.37446283039293793,
+      -0.15409354159706518
+    ],
+    [
+      0.16251541438855624,
+      0.10226591009842723,
+      0.20041167108636154
+    ]
+  ],
+  "sources": [
+    "Copernicus DEM GLO-30",
+    "ESA WorldCover",
+    "Poly Haven Rock Face 03"
+  ]
+}

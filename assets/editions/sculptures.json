@@ -1,0 +1,362 @@
+{
+  "palace": {
+    "uid": 439,
+    "triangles": 39304,
+    "bytes": 203212,
+    "height": 35.41
+  },
+  "angkor": {
+    "uid": 668,
+    "triangles": 21644,
+    "bytes": 114053,
+    "height": 73
+  },
+  "pisa": {
+    "uid": 395,
+    "triangles": 50844,
+    "bytes": 290262,
+    "height": 57.76
+  },
+  "liberty": {
+    "uid": 307,
+    "triangles": 2484,
+    "bytes": 13830,
+    "height": 93.02
+  },
+  "henge": {
+    "uid": 373,
+    "triangles": 856,
+    "bytes": 5128,
+    "height": 8.38
+  },
+  "borobudur": {
+    "uid": 592,
+    "triangles": 23572,
+    "bytes": 121106,
+    "height": 34
+  },
+  "himeji": {
+    "uid": 661,
+    "triangles": 11172,
+    "bytes": 59606,
+    "height": 48.37
+  },
+  "potala": {
+    "uid": 707,
+    "triangles": 21672,
+    "bytes": 113536,
+    "height": 87.0
+  },
+  "moai": {
+    "uid": 715,
+    "triangles": 988,
+    "bytes": 5493,
+    "height": 10.86
+  },
+  "corcovado": {
+    "uid": 1100,
+    "triangles": 1280,
+    "bytes": 6959,
+    "height": 38.31
+  },
+  "treasury": {
+    "uid": 326,
+    "triangles": 7292,
+    "bytes": 39630,
+    "height": 56.23
+  },
+  "tulou": {
+    "uid": 1113,
+    "triangles": 13824,
+    "bytes": 83659,
+    "height": 17.17
+  },
+  "qutb": {
+    "uid": 233,
+    "triangles": 5288,
+    "bytes": 29126,
+    "height": 72.66
+  },
+  "sanchi": {
+    "uid": 524,
+    "triangles": 3972,
+    "bytes": 21682,
+    "height": 20.7
+  },
+  "hercules": {
+    "uid": 1312,
+    "triangles": 792,
+    "bytes": 4502,
+    "height": 54.82
+  },
+  "cordouan": {
+    "uid": 1625,
+    "triangles": 5756,
+    "bytes": 32782,
+    "height": 68.75
+  },
+  "leifeng": {
+    "uid": 1334,
+    "triangles": 15132,
+    "bytes": 85977,
+    "height": 64.59
+  },
+  "foxiang": {
+    "uid": 880,
+    "triangles": 12316,
+    "bytes": 70290,
+    "height": 48.3
+  },
+  "gate": {
+    "uid": 0,
+    "triangles": 4796,
+    "bytes": 25227,
+    "height": 27.37
+  },
+  "arc": {
+    "uid": 0,
+    "triangles": 4308,
+    "bytes": 21215,
+    "height": 49
+  },
+  "needle": {
+    "uid": 0,
+    "triangles": 1680,
+    "bytes": 8910,
+    "height": 184
+  },
+  "taipei": {
+    "uid": 0,
+    "triangles": 7752,
+    "bytes": 41265,
+    "height": 508
+  },
+  "petronas": {
+    "uid": 0,
+    "triangles": 8800,
+    "bytes": 45462,
+    "height": 452
+  },
+  "shard": {
+    "uid": 0,
+    "triangles": 6348,
+    "bytes": 38721,
+    "height": 310
+  },
+  "washington": {
+    "uid": 0,
+    "triangles": 84,
+    "bytes": 449,
+    "height": 169
+  },
+  "sky": {
+    "uid": 0,
+    "triangles": 30604,
+    "bytes": 169755,
+    "height": 634
+  },
+  "shanghaitower": {
+    "uid": 0,
+    "triangles": 17708,
+    "bytes": 111862,
+    "height": 633
+  },
+  "empire": {
+    "uid": 0,
+    "triangles": 6252,
+    "bytes": 30569,
+    "height": 443.0
+  },
+  "willis": {
+    "uid": 0,
+    "triangles": 12236,
+    "bytes": 54001,
+    "height": 527.0
+  },
+  "marina": {
+    "uid": 0,
+    "triangles": 11242,
+    "bytes": 60177,
+    "height": 203.35
+  },
+  "boc": {
+    "uid": 0,
+    "triangles": 9524,
+    "bytes": 48656,
+    "height": 367.0
+  },
+  "lotus": {
+    "uid": 0,
+    "triangles": 30664,
+    "bytes": 173462,
+    "height": 36.07
+  },
+  "indiagate": {
+    "uid": 0,
+    "triangles": 1088,
+    "bytes": 5421,
+    "height": 42.97
+  },
+  "basil": {
+    "uid": 0,
+    "triangles": 32744,
+    "bytes": 189533,
+    "height": 64.4
+  },
+  "dome": {
+    "uid": 0,
+    "triangles": 30346,
+    "bytes": 162940,
+    "height": 88.32
+  },
+  "kinkaku": {
+    "uid": 0,
+    "triangles": 4900,
+    "bytes": 26056,
+    "height": 20.67
+  },
+  "gherkin": {
+    "uid": 0,
+    "triangles": 32752,
+    "bytes": 191421,
+    "height": 180.45
+  },
+  "flatiron": {
+    "uid": 0,
+    "triangles": 11360,
+    "bytes": 68693,
+    "height": 87.4
+  },
+  "skyau": {
+    "uid": 0,
+    "triangles": 2184,
+    "bytes": 11916,
+    "height": 309.0
+  },
+  "europe": {
+    "uid": 0,
+    "triangles": 4016,
+    "bytes": 21669,
+    "height": 105.66
+  },
+  "arcus": {
+    "uid": 0,
+    "triangles": 602,
+    "bytes": 3235,
+    "height": 197.3
+  },
+  "calgary": {
+    "uid": 0,
+    "triangles": 2040,
+    "bytes": 11159,
+    "height": 191.0
+  },
+  "hoc": {
+    "uid": 0,
+    "triangles": 456,
+    "bytes": 2184,
+    "height": 22
+  },
+  "pagoda": {
+    "uid": 0,
+    "triangles": 4672,
+    "bytes": 25833,
+    "height": 99
+  },
+  "osaka": {
+    "uid": 0,
+    "triangles": 8420,
+    "bytes": 45672,
+    "height": 57.04
+  },
+  "cn2": {
+    "uid": 0,
+    "triangles": 25608,
+    "bytes": 161794,
+    "height": 600.0
+  },
+  "barcelona": {
+    "uid": 0,
+    "triangles": 22816,
+    "bytes": 119540,
+    "height": 144.47
+  },
+  "brazil": {
+    "uid": 0,
+    "triangles": 5936,
+    "bytes": 35823,
+    "height": 47
+  },
+  "azadi": {
+    "uid": 0,
+    "triangles": 9216,
+    "bytes": 46318,
+    "height": 46.4
+  },
+  "pantheon": {
+    "uid": 0,
+    "triangles": 8900,
+    "bytes": 50846,
+    "height": 37.55
+  },
+  "castle2": {
+    "uid": 0,
+    "triangles": 8404,
+    "bytes": 45221,
+    "height": 43.77
+  },
+  "rock": {
+    "uid": 0,
+    "triangles": 5980,
+    "bytes": 32298,
+    "height": 36
+  },
+  "londoneye": {
+    "uid": 0,
+    "triangles": 28888,
+    "bytes": 168324,
+    "height": 135.1
+  },
+  "peiglass": {
+    "uid": 0,
+    "triangles": 5202,
+    "bytes": 30701,
+    "height": 22.03
+  },
+  "transam": {
+    "uid": 0,
+    "triangles": 24160,
+    "bytes": 117553,
+    "height": 260
+  },
+  "sail": {
+    "uid": 0,
+    "triangles": 11784,
+    "bytes": 72144,
+    "height": 321.07
+  },
+  "wright": {
+    "uid": 0,
+    "triangles": 3676,
+    "bytes": 20982,
+    "height": 36
+  },
+  "swfc": {
+    "uid": 0,
+    "triangles": 2544,
+    "bytes": 16999,
+    "height": 492.2
+  },
+  "cayan": {
+    "uid": 0,
+    "triangles": 27012,
+    "bytes": 127192,
+    "height": 306.5
+  },
+  "mumbaigate": {
+    "uid": 0,
+    "triangles": 4052,
+    "bytes": 20429,
+    "height": 25.91
+  }
+}

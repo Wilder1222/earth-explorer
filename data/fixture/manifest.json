@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "width": 512,
+  "height": 256,
+  "crs": "EPSG:4326",
+  "registration": "pixel-center",
+  "units": "m",
+  "sourceSha256": null,
+  "synthetic": true,
+  "publicationAllowed": false,
+  "min": -2400.0,
+  "max": 1600.0,
+  "files": {
+    "height.f32": {
+      "bytes": 524288,
+      "sha256": "00ada04173470ac05036bc07a6269adefc15619121f36b3ac5d442174cf5e81e"
+    },
+    "land.u8": {
+      "bytes": 131072,
+      "sha256": "1bb653bef419a682ba52e8ce72568372e5d9835602041904730ca35c1aae2684"
+    },
+    "coast-pixels.f32": {
+      "bytes": 524288,
+      "sha256": "9ea2751af0b101e531d66924de72b803f63fa3865dd7eb0c4fdc3009453bf23f"
+    },
+    "slope-deg.f32": {
+      "bytes": 524288,
+      "sha256": "2e0b71e921b44982bb94a96185f6cd5e6efd2590f18d68849c5c96534319398f"
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "generator": "pipeline/atlas.py v1",
+  "sources": {
+    "cloud_combined_8192.tif": {
+      "url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_8192.tif",
+      "mirror": "https://raw.githubusercontent.com/voltura/voltura-worlds/main/assets/orbit/earth-clouds-8192.tif",
+      "reference": "https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/",
+      "credit": "NASA GSFC / Reto Stockli, Blue Marble clouds (2002)",
+      "license": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "retrievedOn": "2026-12-29",
+      "sha256": "d137775d8966ab8d443fd5126dc6e7ad72072bc1ed50555c5818d221735daf0f"
+    },
+    "BlackMarble_2016_01deg_gray.jpg": {
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144897/BlackMarble_2016_01deg_gray.jpg",
+      "reference": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/",
+      "credit": "NASA Earth Observatory, Black Marble 2016",
+      "license": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "retrievedOn": "2026-12-29",
+      "sha256": "4d2158f59123dadf0696a1cf8909c45018a1de8d0daab40da04122a5aa7f27c6"
+    },
+    "everest.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N27_00_E086_00_DEM/Copernicus_DSM_COG_10_N27_00_E086_00_DEM.tif",
+      "reference": "https://registry.opendata.aws/copernicus-dem/",
+      "credit": "Copernicus DEM GLO-30",
+      "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "retrievedOn": "2026-12-29",
+      "sha256": "4dfc87a0dec44a8a037164ddade45dd24bb53187176b5a14175c265bd6d20e76"
+    },
+    "Copernicus_DSM_COG_10_N27_00_E087_00_DEM.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N27_00_E087_00_DEM/Copernicus_DSM_COG_10_N27_00_E087_00_DEM.tif",
+      "reference": "https://registry.opendata.aws/copernicus-dem/",
+      "credit": "Copernicus DEM GLO-30",
+      "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "retrievedOn": "2026-12-29",
+      "sha256": "66e9fb86f48e82b4d4338a130fcc170e282814f5f454ad1f6c0de88ea2fdc6a4"
+    },
+    "Copernicus_DSM_COG_10_N28_00_E086_00_DEM.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_E086_00_DEM/Copernicus_DSM_COG_10_N28_00_E086_00_DEM.tif",
+      "reference": "https://registry.opendata.aws/copernicus-dem/",
+      "credit": "Copernicus DEM GLO-30",
+      "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "retrievedOn": "2026-12-29",
+      "sha256": "c13a224161a9fb9de14ea259a9f5dfa3c9d39f975c78c53b87e497c04b3c4b9c"
+    },
+    "Copernicus_DSM_COG_10_N28_00_E087_00_DEM.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_E087_00_DEM/Copernicus_DSM_COG_10_N28_00_E087_00_DEM.tif",
+      "reference": "https://registry.opendata.aws/copernicus-dem/",
+      "credit": "Copernicus DEM GLO-30",
+      "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "retrievedOn": "2026-12-29",
+      "sha256": "121a2baa9d5554ae1dda86d56d29a42a07ff75937040b37017266965aaeac6c3"
+    }
+  },
+  "geographySource": "geography.json: etopo-global.tif",
+  "regions": {
+    "everest": {
+      "bounds": [
+        86.765,
+        27.8806215,
+        87.085,
+        28.0953785
+      ],
+      "width": 768,
+      "height": 515,
+      "source": "Copernicus DEM GLO-30",
+      "min": 4157,
+      "max": 8733
+    },
+    "sahara": {
+      "bounds": [
+        14.1,
+        18.3844105,
+        20.9,
+        23.2155895
+      ],
+      "width": 408,
+      "height": 290,
+      "source": "ETOPO 2022 \u00b7 60\u2033",
+      "min": 302,
+      "max": 3285
+    },
+    "rift": {
+      "bounds": [
+        33.419999999999995,
+        -3.0516875,
+        38.82,
+        1.0516874999999999
+      ],
+      "width": 324,
+      "height": 246,
+      "source": "ETOPO 2022 \u00b7 60\u2033",
+      "min": 253,
+      "max": 4990
+    },
+    "mariana": {
+      "bounds": [
+        139.0,
+        8.965562,
+        145.39999999999998,
+        13.734437999999999
+      ],
+      "width": 384,
+      "height": 286,
+      "source": "ETOPO 2022 \u00b7 60\u2033",
+      "min": -10708,
+      "max": 279
+    },
+    "hawaii": {
+      "bounds": [
+        -157.76,
+        17.954196,
+        -153.36,
+        21.105804000000003
+      ],
+      "width": 264,
+      "height": 189,
+      "source": "ETOPO 2022 \u00b7 60\u2033",
+      "min": -5754,
+      "max": 4024
+    },
+    "andes": {
+      "bounds": [
+        -74.21000000000001,
+        -35.3376065,
+        -65.81,
+        -29.962393499999997
+      ],
+      "width": 504,
+      "height": 323,
+      "source": "ETOPO 2022 \u00b7 60\u2033",
+      "min": -6408,
+      "max": 6085
+    },
+    "amazon": {
+      "bounds": [
+        -63.05,
+        -5.3966205,
+        -57.05,
+        -0.8433795000000002
+      ],
+      "width": 360,
+      "height": 273,
+      "source": "ETOPO 2022 \u00b7 60\u2033",
+      "min": 6,
+      "max": 291
+    },
+    "greenland": {
+      "bounds": [
+        -46.5,
+        64.78900549999999,
+        -34.5,
+        68.4109945
+      ],
+      "width": 720,
+      "height": 217,
+      "source": "ETOPO 2022 \u00b7 60\u2033",
+      "min": -1120,
+      "max": 3170
+    },
+    "iceland": {
+      "bounds": [
+        -24.66,
+        62.9013275,
+        -12.66,
+        66.7786725
+      ],
+      "width": 720,
+      "height": 233,
+      "source": "ETOPO 2022 \u00b7 60\u2033",
+      "min": -1915,
+      "max": 1965
+    }
+  },
+  "files": {
+    "clouds.r8.gz": {
+      "sha256": "91f5f1a30cfd6c947138751b1aa91c47bfb0b87186890a7dfb8f9116fe05e65b",
+      "bytes": 6700536,
+      "shape": [
+        2048,
+        4096
+      ],
+      "dtype": "|u1"
+    },
+    "orbit.i16.gz": {
+      "sha256": "d5166a38285f181cb28b6f71a1d12b409e04b91e4526abb6572505252356fdc4",
+      "bytes": 14487162,
+      "shape": [
+        2160,
+        4320
+      ],
+      "dtype": "<i2"
+    },
+    "everest.i16.gz": {
+      "sha256": "fcf824541551dc25caac37ccefb1e1e22087744b62dece59f7460f5baec43078",
+      "bytes": 556734,
+      "shape": [
+        515,
+        768
+      ],
+      "dtype": "<i2"
+    },
+    "sahara.i16.gz": {
+      "sha256": "a65c88bf67bf05f70df1fea80885dd022e506fa3122c98b54b04a46580e77d9b",
+      "bytes": 150650,
+      "shape": [
+        290,
+        408
+      ],
+      "dtype": "<i2"
+    },
+    "rift.i16.gz": {
+      "sha256": "5ab88a148af5673c7c55f5b152cec7ccaa6da58a34f9708ff56ff86bff122e97",
+      "bytes": 112743,
+      "shape": [
+        246,
+        324
+      ],
+      "dtype": "<i2"
+    },
+    "mariana.i16.gz": {
+      "sha256": "be9ba7ec508f82e9a2d2441dbfdefafabd5b21f46c35f1bb101be7efa028b824",
+      "bytes": 181835,
+      "shape": [
+        286,
+        384
+      ],
+      "dtype": "<i2"
+    },
+    "hawaii.i16.gz": {
+      "sha256": "1f8b28e237efbfb2f416de399c1e0b34bce9122e8b2b700daf316ff567a3ecd3",
+      "bytes": 78651,
+      "shape": [
+        189,
+        264
+      ],
+      "dtype": "<i2"
+    },
+    "andes.i16.gz": {
+      "sha256": "ff9eccd964bdf0a807a2c004677fc9eb5d43fd610d56ad5ac7f08232189ae837",
+      "bytes": 256073,
+      "shape": [
+        323,
+        504
+      ],
+      "dtype": "<i2"
+    },
+    "amazon.i16.gz": {
+      "sha256": "c14395b44c5eb994bf89bc45cd41b78d655260ec9e255cd0727318d15f062231",
+      "bytes": 85058,
+      "shape": [
+        273,
+        360
+      ],
+      "dtype": "<i2"
+    },
+    "greenland.i16.gz": {
+      "sha256": "d50189bafde1d4f8c6f72f3b2b5d21139a658f609e368f150a070f1fa938f524",
+      "bytes": 182375,
+      "shape": [
+        217,
+        720
+      ],
+      "dtype": "<i2"
+    },
+    "iceland.i16.gz": {
+      "sha256": "7e0be961f80f5f92307f52fab3649c346953997410645829a89b59e6f6176361",
+      "bytes": 216988,
+      "shape": [
+        233,
+        720
+      ],
+      "dtype": "<i2"
+    },
+    "night.jpg": {
+      "sha256": "4d2158f59123dadf0696a1cf8909c45018a1de8d0daab40da04122a5aa7f27c6",
+      "bytes": 365655
+    }
+  }
+}

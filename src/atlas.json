@@ -1,0 +1,130 @@
+[
+  {
+    "id": "everest",
+    "name": "喜马拉雅山脉",
+    "en": "Himalayas",
+    "lon": 86.92521,
+    "lat": 27.98883,
+    "kind": "亚洲 · 雪山",
+    "key": "珠穆朗玛峰 珠峰 Mount Everest",
+    "detail": "沿珠峰南坡的冰川向上飞行，在雪线之上辨认山脊、冰壁与深谷。",
+    "span": 0.32,
+    "scale": 1.8
+  },
+  {
+    "id": "arve",
+    "name": "阿尔沃河谷",
+    "en": "Vallée de l’Arve",
+    "lon": 6.83,
+    "lat": 45.90363,
+    "key": "霞慕尼 河流 森林 松林 法国 Chamonix Arve",
+    "kind": "欧洲 · 森林河谷",
+    "detail": "沿阿尔沃河穿过霞慕尼谷地。顺着浅色的河水向上游望去，两岸针叶林一直延伸到山脚。"
+  },
+  {
+    "id": "alps",
+    "name": "阿尔卑斯山",
+    "en": "The Alps",
+    "lon": 6.8652,
+    "lat": 45.8327,
+    "kind": "欧洲 · 山谷",
+    "key": "Mont Blanc 勃朗峰 安纳西湖",
+    "detail": "从安纳西湖畔的森林攀向勃朗峰，近看南针峰岩壁间的缆车站。"
+  },
+  {
+    "id": "sahara",
+    "name": "撒哈拉沙漠",
+    "en": "Sahara",
+    "lon": 17.5,
+    "lat": 20.8,
+    "kind": "非洲 · 荒漠",
+    "key": "提贝斯提 Tibesti",
+    "detail": "在辽阔的沙海中找到提贝斯提高地，看看干谷如何从火山坡面向外延伸。",
+    "span": 6.8,
+    "scale": 29
+  },
+  {
+    "id": "rift",
+    "name": "东非大裂谷",
+    "en": "Great Rift Valley",
+    "lon": 36.12,
+    "lat": -1.0,
+    "kind": "非洲 · 裂谷",
+    "key": "肯尼亚 Kenya",
+    "detail": "俯瞰肯尼亚高地，转动模型，寻找南北延伸的谷底与两侧陡峭的崖壁。",
+    "span": 5.4,
+    "scale": 16
+  },
+  {
+    "id": "mariana",
+    "name": "马里亚纳海沟",
+    "en": "Mariana Trench",
+    "lon": 142.2,
+    "lat": 11.35,
+    "kind": "太平洋 · 海沟",
+    "key": "挑战者深渊 海底",
+    "detail": "移去海水，沿弧形深沟寻找西太平洋海底最陡的坡面。",
+    "span": 6.4,
+    "scale": 8
+  },
+  {
+    "id": "hawaii",
+    "name": "夏威夷岛",
+    "en": "Hawaiʻi",
+    "lon": -155.56,
+    "lat": 19.53,
+    "kind": "太平洋 · 火山岛",
+    "key": "Hawaii Mauna Loa 冒纳罗亚",
+    "detail": "从深海底部向上看，海面以上的岛屿只是这座火山基底的一部分。",
+    "span": 4.4,
+    "scale": 6
+  },
+  {
+    "id": "andes",
+    "name": "安第斯山脉",
+    "en": "Andes",
+    "lon": -70.01,
+    "lat": -32.65,
+    "kind": "南美洲 · 山地",
+    "key": "Aconcagua 阿空加瓜",
+    "detail": "从太平洋海沟穿过狭窄海岸，追踪安第斯山脊向内陆隆起的过程。",
+    "span": 8.4,
+    "scale": 8
+  },
+  {
+    "id": "amazon",
+    "name": "内格罗河",
+    "en": "Rio Negro",
+    "lon": -60.13,
+    "lat": -3.04,
+    "kind": "南美洲 · 平原",
+    "key": "亚马孙 亚马逊 巴西 河流 雨林",
+    "detail": "在马瑙斯以西，俯瞰亚马孙流域的黑水河与雨林。",
+    "span": 6,
+    "scale": 94
+  },
+  {
+    "id": "greenland",
+    "name": "格陵兰冰盖",
+    "en": "Greenland",
+    "lon": -40.5,
+    "lat": 66.6,
+    "kind": "北美洲 · 冰原",
+    "key": "格陵兰岛",
+    "detail": "沿冰盖向东海岸下降，观察峡湾如何把陡峭的岸线切分成狭长半岛。",
+    "span": 12,
+    "scale": 14
+  },
+  {
+    "id": "iceland",
+    "name": "冰岛",
+    "en": "Iceland",
+    "lon": -18.66,
+    "lat": 64.84,
+    "kind": "欧洲 · 火山岛",
+    "key": "北大西洋",
+    "detail": "从海底洋脊抬升到火山高地，比较岛屿两侧的海岸轮廓。",
+    "span": 12,
+    "scale": 18
+  }
+]

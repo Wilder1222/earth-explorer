@@ -1,0 +1,42 @@
+{
+  "desktop": {
+    "frames": 275,
+    "pins": 1441,
+    "papers": 222,
+    "pinSwaps": 219,
+    "paperSwaps": 68,
+    "switches": 167,
+    "maxLag": 1168.5194715809696,
+    "worst": [
+      "东非大裂谷",
+      15900000,
+      961.5999755859375,
+      663.9000244140625,
+      0,
+      0
+    ],
+    "duplicates": 0,
+    "sideFlips": 7,
+    "landing": 10588352.649177779
+  },
+  "mobile": {
+    "frames": 435,
+    "pins": 1517,
+    "papers": 63,
+    "pinSwaps": 108,
+    "paperSwaps": 20,
+    "switches": 60,
+    "maxLag": 521.0529859430386,
+    "worst": [
+      "东非大裂谷",
+      15900000,
+      275.6000061035156,
+      442.20001220703125,
+      0,
+      0
+    ],
+    "duplicates": 0,
+    "sideFlips": 7,
+    "landing": 10588352.649177779
+  }
+}

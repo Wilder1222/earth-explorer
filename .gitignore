@@ -1,0 +1,33 @@
+# Dependencies and local builds
+node_modules/
+/dist/
+coverage/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Downloaded inputs and intermediate datasets
+/data/raw/
+/data/normalized/
+/data/splat-pilot/
+/data/.libs/
+
+# Internal review material and local tools
+/reference/
+/.agents/
+*.blend[0-9]*
+*.blend@
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+*.log
+
+# Private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx

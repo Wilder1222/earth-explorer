@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "synthetic": true,
+  "publicationAllowed": false,
+  "sourceSha256": "00ada04173470ac05036bc07a6269adefc15619121f36b3ac5d442174cf5e81e",
+  "size": 65,
+  "level": 1,
+  "entries": [
+    {
+      "id": "terrain/px/1/0/0",
+      "file": "px-1-0-0.f32",
+      "bytes": 16900,
+      "sha256": "412c3da3a8b8be0a0d2ae4709dd1e09eb74c0e160c057e83a5dc38dc35c40338",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/px/1/1/0",
+      "file": "px-1-1-0.f32",
+      "bytes": 16900,
+      "sha256": "5f8001e1bf3d6811772bf1e45cbfb37fef61fde1d9b11fd863d7d619936542a5",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/px/1/0/1",
+      "file": "px-1-0-1.f32",
+      "bytes": 16900,
+      "sha256": "25476255774190a44eaa93ff0333480e521a202b52ad5e11c121a7c32cdd0eae",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/px/1/1/1",
+      "file": "px-1-1-1.f32",
+      "bytes": 16900,
+      "sha256": "89a6c86c0929bbd765e9e3d3727cb9d3bfa7e2912a2c3b37481fb1c530e5b401",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/nx/1/0/0",
+      "file": "nx-1-0-0.f32",
+      "bytes": 16900,
+      "sha256": "4fa1f894037c12d9ab986ce5d3d83bd8e5f8ce963a095843cd1d34f21897b026",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/nx/1/1/0",
+      "file": "nx-1-1-0.f32",
+      "bytes": 16900,
+      "sha256": "ae1aa8e6b10b3441501e8a13d998fe8e0c1def6598ee42bb12cf6f9ab080aa95",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/nx/1/0/1",
+      "file": "nx-1-0-1.f32",
+      "bytes": 16900,
+      "sha256": "a81ade85fc19da7548b4fef08b35675e7542a3908157c0a7aab65556cdef8566",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/nx/1/1/1",
+      "file": "nx-1-1-1.f32",
+      "bytes": 16900,
+      "sha256": "383f7af607e69da00ebf53847801b0b980628a1db8879fd28850eee02281c661",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/py/1/0/0",
+      "file": "py-1-0-0.f32",
+      "bytes": 16900,
+      "sha256": "e9b57f33d3f4a4fcd793cb034e14bcb0e3a173cdb183d7bcb35a117a339f1408",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/py/1/1/0",
+      "file": "py-1-1-0.f32",
+      "bytes": 16900,
+      "sha256": "22fdd275b654381480df0aa510b244baa91fb5a089860fa7bccc6b318d54b883",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/py/1/0/1",
+      "file": "py-1-0-1.f32",
+      "bytes": 16900,
+      "sha256": "11ff4b1b987b5861b5b8c26e306058e2e373c506db3f56a4cdc07e0bd4901e53",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/py/1/1/1",
+      "file": "py-1-1-1.f32",
+      "bytes": 16900,
+      "sha256": "f8c37b9c17ab3b0bf74715ba7a1d879762e1571702518d6c535c39f5b4253ac2",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/ny/1/0/0",
+      "file": "ny-1-0-0.f32",
+      "bytes": 16900,
+      "sha256": "25320cb28cb3b405aa38aec52254a68b971250664a9cbd8b7ee17ad036a21729",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/ny/1/1/0",
+      "file": "ny-1-1-0.f32",
+      "bytes": 16900,
+      "sha256": "0de0e14e3bb2046c02703a5e977ad519ed1f82bf024ad3b8d0bd91258252a053",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/ny/1/0/1",
+      "file": "ny-1-0-1.f32",
+      "bytes": 16900,
+      "sha256": "4c1ac3bede435a834ca53cc190fc201048a4b2837a0c970e570df3cc25005467",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/ny/1/1/1",
+      "file": "ny-1-1-1.f32",
+      "bytes": 16900,
+      "sha256": "8e65ea847464f561b01e16931baaf59724098fec61018ff161607757a547281b",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/pz/1/0/0",
+      "file": "pz-1-0-0.f32",
+      "bytes": 16900,
+      "sha256": "2f0f2a224748149043c653dd734363492a036743536cb99e99d0769e3683e05d",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/pz/1/1/0",
+      "file": "pz-1-1-0.f32",
+      "bytes": 16900,
+      "sha256": "8a83ec9f069c54793050b981554c97c396e152b119dfbe703367cb0f38e89d61",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/pz/1/0/1",
+      "file": "pz-1-0-1.f32",
+      "bytes": 16900,
+      "sha256": "b38811ae20b95696fa463a03776856c7c5c76c552a384865a8c13d7412f08a43",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/pz/1/1/1",
+      "file": "pz-1-1-1.f32",
+      "bytes": 16900,
+      "sha256": "1a9d2d13687a84173fd4d587750fc1b8e59aabec3d1a54bf95134d1aea8ba6d4",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/nz/1/0/0",
+      "file": "nz-1-0-0.f32",
+      "bytes": 16900,
+      "sha256": "a931db8feab16fbb36199ea5f3bbf6149ca8f8c0f09ba6b7b362bc2084d5dcbd",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/nz/1/1/0",
+      "file": "nz-1-1-0.f32",
+      "bytes": 16900,
+      "sha256": "518ec7517205896fd892f55cad171a8e2af12cc1f588a642967f9f8eb8183d44",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/nz/1/0/1",
+      "file": "nz-1-0-1.f32",
+      "bytes": 16900,
+      "sha256": "05a01cffd619dd9929a577a47bc24ff1489d77314b335f23f607a4de505d6758",
+      "triangles": 8192
+    },
+    {
+      "id": "terrain/nz/1/1/1",
+      "file": "nz-1-1-1.f32",
+      "bytes": 16900,
+      "sha256": "c89e2055487c958da5530f0b093bf522c511102896df7d593b331a210bef376f",
+      "triangles": 8192
+    }
+  ]
+}

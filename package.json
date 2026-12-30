@@ -1,0 +1,37 @@
+{
+  "name": "earth-explorer",
+  "version": "0.11.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:web": "node scripts/build.mjs web",
+    "build:all": "npm run build:web",
+    "test:unit": "node --test tests/*.test.mjs",
+    "test:browser": "python -X utf8 tests/surface.py",
+    "test:all": "npm run test:unit && npm run test:assets && npm run test:browser",
+    "assets:fixture": "python pipeline/prepare_dem.py --fixture --out data/fixture",
+    "test:assets": "python tests/test_pipeline.py",
+    "setup:three": "npm install --save-exact three@latest esbuild@latest",
+    "build:three": "npm run build:web",
+    "assets:tiles": "node pipeline/build_tiles.mjs data/fixture data/tiles-fixture 1",
+    "assets:fetch": "python pipeline/fetch_sources.py",
+    "assets:terrain": "python pipeline/build_release_assets.py",
+    "assets:atlas": "python pipeline/atlas.py",
+    "release": "npm run build:web && npm run test:all && python scripts/package_release.py",
+    "preview": "python -m http.server 8810 --bind 127.0.0.1 --directory dist/web",
+    "assets:atelier": "node scripts/build-editions.mjs atelier",
+    "assets:subjects": "node scripts/build-subjects.mjs",
+    "assets:editions": "node scripts/build-editions.mjs",
+    "assets:surface": "python pipeline/stream.py && python pipeline/surface.py && python pipeline/illustration.py"
+  },
+  "dependencies": {
+    "@mapbox/vector-tile": "3.0.0",
+    "earcut": "3.3.0",
+    "pbf": "5.2.1",
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "vite": "8.4.1"
+  }
+}

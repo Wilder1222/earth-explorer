@@ -1,0 +1,46 @@
+{
+  "desktop": {
+    "frames": 332,
+    "pins": 1821,
+    "papers": 222,
+    "pinSwaps": 0,
+    "paperSwaps": 0,
+    "switches": 0,
+    "maxLag": 3.0517578125e-05,
+    "worst": [
+      "孟菲斯及其墓地金…",
+      8938065,
+      1012.9199829101562,
+      552.260009765625,
+      1012.9199829101562,
+      552.260009765625
+    ],
+    "duplicates": 0,
+    "sideFlips": 4,
+    "landing": 10588352.649177779,
+    "wheelDistance": 8287551.671016755,
+    "clicked": "wh-404"
+  },
+  "mobile": {
+    "frames": 360,
+    "pins": 1002,
+    "papers": 80,
+    "pinSwaps": 0,
+    "paperSwaps": 0,
+    "switches": 0,
+    "maxLag": 1.52587890625e-05,
+    "worst": [
+      "东非大裂谷",
+      10138288,
+      313.70001220703125,
+      501.5299987792969,
+      313.70001220703125,
+      501.5299987792969
+    ],
+    "duplicates": 0,
+    "sideFlips": 3,
+    "landing": 10588352.649177779,
+    "wheelDistance": 8287551.671016755,
+    "clicked": "wh-404"
+  }
+}

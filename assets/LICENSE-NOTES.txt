@@ -1,0 +1,208 @@
+Earth Explorer · data and attribution
+
+Elevation: NOAA National Centers for Environmental Information, ETOPO 2022
+v1, ice surface. The global GeoTIFF uses 60 arc-second data and is resampled
+to 5 arc-minute grid centers. CC0-1.0.
+https://www.ncei.noaa.gov/products/etopo-global-relief-model
+
+Land imagery: NASA Earth Observatory / Reto Stöckli (NASA GSFC), Blue Marble
+Next Generation base map, July 2004. Resized and composited with an original
+ocean palette derived from ETOPO 2022. No implication of NASA endorsement.
+https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/
+https://www.nasa.gov/nasa-brand-center/images-and-media/
+
+Alps relief: produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and
+© Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the
+European Union and ESA; all rights reserved.
+The organisations in charge of the Copernicus programme by law or by
+delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+Copernicus DEM was accessed on 2026-12-04 from
+https://registry.opendata.aws/copernicus-dem/
+https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf
+
+Alps land and water classification: © ESA WorldCover project 2021 /
+Contains modified Copernicus Sentinel data (2021) processed by ESA
+WorldCover consortium. CC BY 4.0. Cropped, reprojected and used to derive
+material maps and vegetation placement.
+https://doi.org/10.5281/zenodo.7254221
+https://creativecommons.org/licenses/by/4.0/
+
+The selectable region raster is the inherited Natural Earth low-resolution
+development fixture (version unverified). Geographical boundaries are
+simplified samples. Data files and source checksums are listed in geography.json.
+https://www.naturalearthdata.com/about/terms-of-use/
+
+Rendering library: Three.js r188, MIT. See THREE-LICENSE.txt.
+
+Orbital and regional fields in atlas.json (retrieved 2026-12-29):
+NOAA NCEI ETOPO 2022 v1 ice surface, CC0. Orbital grid averaged to
+5 arc-minutes. Regional extracts use the 60 arc-second source.
+Everest uses four additional Copernicus DEM GLO-30 tiles. The attribution,
+license and disclaimer for Copernicus above apply to this region as well.
+NASA GSFC, Reto Stoeckli, Blue Marble clouds (2002), sampled as density.
+https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/
+NASA Earth Observatory, Black Marble 2016, VIIRS / Suomi NPP night lights.
+https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/
+NASA media guidelines above apply. Simulated light, cloud movement and
+colors are artistic. No live weather, survey or navigation data.
+
+Photographic materials and model sources used for the miniatures. Poly Haven, CC0 1.0.
+Rock Face 03 — Dario Barresi and Rico Cilliers. https://polyhaven.com/a/rock_face_03
+Forest Ground 04 — Rob Tuytel and Rico Cilliers. https://polyhaven.com/a/forest_ground_04
+Fir Tree 01 — Rob Tuytel and Rico Cilliers. https://polyhaven.com/a/fir_tree_01
+Rock Moss Set 01 — Kless Gyzen. https://polyhaven.com/a/rock_moss_set_01
+Tree Small 02 — Rico Cilliers. https://polyhaven.com/a/tree_small_02
+Sources were scaled, placed and shaded for these artistic dioramas. Vegetation and stones
+illustrate the miniature environment. Species and individual positions are illustrative.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Architectural meshes are original miniatures produced for Earth Explorer.
+Eiffel Tower architectural reference: https://www.toureiffel.paris/en/the-monument
+Colosseum architectural reference: https://colosseo.it/en/area/the-colosseum/
+Aiguille du Midi and cable-car reference: https://aiguilledumidi.montblancnaturalresort.com/en
+Landmark coordinates serve as geographic anchors. The houses, platforms, tower height
+and cable route are artistically scaled interpretations.
+
+Web 0.6 · added layers, source retrieval 2026-12-29
+
+Sentinel-2 cloudless - https://s2maps.eu by EOX IT Services GmbH
+(Contains modified Copernicus Sentinel data 2016 & 2017)
+2016 layer, CC BY 4.0. https://creativecommons.org/licenses/by/4.0/
+https://cloudless.eox.at/pricing
+https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg
+The application blends, shades and reprojects these source tiles. No EOX
+2018+ mosaic is used by the application or contained in this package.
+
+IGN France BD ORTHO and BD TOPO · Licence Ouverte / Open Licence 2.0
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+https://data.geopf.fr/wmts · ORTHOIMAGERY.ORTHOPHOTOS (PM)
+https://data.geopf.fr/wfs/ows · BDTOPO_V3:batiment, surface_hydrographique,
+troncon_de_route. Paris and Chamonix. Derived footprints, simplified walls,
+estimated height where unspecified, channel masks, and illustrative bridge.
+No scanned maps. These data, the aerial photos, and the satellite images
+were captured on different dates and will not necessarily coincide.
+
+Paris trees © Ville de Paris · https://opendata.paris.fr/explore/assets/les-arbres/
+Open Database License 1.0 https://opendatacommons.org/licenses/odbl/1-0/
+The individual ODbL extract is supplied separately at stream/trees.json.gz,
+fields geo_point_2d and hauteurenm within 1.3 km of the tower.
+Tree species, crowns, shading and normalization of heights are illustrative.
+
+Terrain Tiles by Mapzen on AWS · https://registry.opendata.aws/terrain-tiles/
+https://elevation-tiles-prod.s3.amazonaws.com/terrarium/{z}/{x}/{y}.png
+Reprojected, interpolated, and mixed with regional elevation models.
+Underlying source credits and conditions:
+https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+ArcticDEM DEM(s) derived from DigitalGlobe, Inc. imagery, funded by NSF
+awards 1043681, 1559691 and 1542736. Australia © Commonwealth of Australia
+(Geoscience Australia) 2017. Austria © offene Daten Österreichs – Digitales
+Geländemodell (DGM) Österreich. Canada contains information under the Open
+Government Licence – Canada. EU-DEM layers produced using Copernicus data
+and information funded by the European Union. ETOPO1 courtesy of NOAA.
+Mexico INEGI, Continental relief 2016. New Zealand Copyright 2011 Crown
+copyright (c) Land Information New Zealand and the New Zealand Government,
+all rights reserved. Norway © Kartverket. United Kingdom © Environment
+Agency copyright and/or database right 2015, all rights reserved.
+3DEP (formerly NED), GMTED2010 and SRTM courtesy of U.S. Geological Survey.
+Illustrated atlas · v0.7
+IGN France BD TOPO · Licence Ouverte / Open Licence 2.0
+https://data.geopf.fr/wfs/ows · BDTOPO_V3:surface_hydrographique and
+BDTOPO_V3:cours_d_eau, upper Arve and adjoining lakes. Extracted 2026-12-29.
+Derived signed distance fields include simplified and widened water symbols.
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+Natural Earth · 1:10m Rivers + Lake Centerlines · public domain
+https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/
+Major features rasterized into river-ink.u8.gz.
+The brush texture, paper grain, cottage clusters, flags, illustrative trail
+and tree shapes are generated for this atlas. Tree sizes, positions of
+individual buildings, highlights and trail are illustrative only.
+
+Global illustrated layers · v0.8
+OpenFreeMap https://openfreemap.org/ (https://tiles.openfreemap.org/planet)
+© OpenMapTiles https://openmaptiles.org/docs/schema/
+Cartography and schema attribution · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Map data © OpenStreetMap contributors https://www.openstreetmap.org/copyright
+Open Database License https://opendatacommons.org/licenses/odbl/1-0/
+The browser requests map tiles by location at runtime. This package does
+not redistribute those vector tiles. Land cover, water, roads, place labels
+and building parts are stylised. Heights can be estimated. Landmark meshes
+are original procedural illustrations with approximate geometry and placement.
+Place lookup on explicit search via Photon https://photon.komoot.io/
+https://github.com/komoot/photon (map data © OpenStreetMap contributors).
+Bundled vector library notices are in VECTOR-LICENSES.txt.
+
+UNESCO World Heritage List, whc001, retrieved 2026-12-29
+https://data.unesco.org/explore/dataset/whc001/
+https://whc.unesco.org/en/list/
+The separate heritage.json dataset is adapted from UNESCO's data under
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+https://creativecommons.org/licenses/by-sa/4.0/
+Changes include selected fields, cleaned names, rounded coordinates, short
+Chinese search names, serial components and two representative locations.
+These include Saint-Sernin (Toulouse) for 868 and Tyne Cot for 1567.
+Source identification: https://whc.unesco.org/document/154482
+and https://whc.unesco.org/document/198547
+No UNESCO images or emblems are included. No endorsement is implied.
+The Parthenon and El Castillo are original, stylized Blender models.
+Design references: https://www.ysma.gr/en/monuments/parthenon/
+https://www.inah.gob.mx/foto-del-dia/el-castillo-de-chichen-itza-arquitectura-astronomia-y-tiempo
+
+Badaling · map data © OpenStreetMap contributors
+https://www.openstreetmap.org/copyright · https://opendatacommons.org/licenses/odbl/1-0/
+The separate badaling.json extract is available under ODbL 1.0. Seven stepped
+ways and nine mapped defensive tower positions were selected from
+https://api.openstreetmap.org/api/0.6/map.json?bbox=116.010,40.349,116.039,40.374
+on 2026-12-29. Way nodes are resolved, tower positions averaged and axes
+approximated. Battlements, masonry, colours and dimensions are artistic.
+World Heritage reliefs and miniature buildings · Web 0.9
+Source datasets are separate from the UNESCO catalogue. Terrain Tiles by
+Mapzen on AWS and ETOPO 2022 are credited above. Resampled, quantized and
+sharpened display grids and symbolic slope outcrops are illustrative.
+Natural Earth (public domain), 1:10m Reefs, v4.0.0. Selected lines were
+rasterized into soft, exaggerated bands. Width and colour are illustration.
+https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-reefs/
+
+Buildings from Overture Maps Foundation, release 2026-12-16.0.
+https://docs.overturemaps.org/attribution/#buildings
+https://docs.overturemaps.org/guides/buildings/
+Contains data from © OpenStreetMap contributors (ODbL 1.0)
+https://www.openstreetmap.org/copyright
+Esri Community Maps contributors (CC BY 4.0), https://communitymaps.arcgis.com/
+Microsoft Global ML Building Footprints (ODbL 1.0)
+https://github.com/microsoft/GlobalMLBuildingFootprints
+Google Open Buildings (CC BY 4.0), https://sites.research.google/open-buildings/
+USGS 3D Elevation Program (3DEP), https://www.usgs.gov/3d-elevation-program
+Qian Shi et al., East Asian building vectors, Zenodo 2023 (CC BY 4.0)
+https://doi.org/10.5281/zenodo.8174931
+Base Topográfica Nacional 2024 (BTN), Instituto Geográfico Nacional de España
+© Instituto Geográfico Nacional, https://www.ign.es/ (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+The selected and transformed building database is supplied separately under
+ODbL 1.0 at ./editions/buildings.json.gz relative to this file.
+https://opendatacommons.org/licenses/odbl/1-0/
+Changes include cropping, local coordinate projection, ring union, selection,
+simplification and normalization of attributes. Coordinates, heights, roof
+profiles and windows in the artwork may be adjusted or inferred. None of
+these organizations endorses this application. Not for survey or navigation.
+The hand-authored geometric landmark designs use original procedural forms.
+No map screenshots, reference photos or commercial 3D scans are bundled.
+
+World Heritage miniature studies · Web 0.10
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium
+Zanaga et al., ESA WorldCover 10 m 2021 v200, https://doi.org/10.5281/zenodo.7254221
+https://esa-worldcover.org/en/data-access · CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Regional sampling and resampling of land-cover classes, illustrative colours, foliage and rock placement. Zero indicates no valid source sample.
+Wikidata P757, P18, P625 and entity identifiers, CC0 https://www.wikidata.org/wiki/Wikidata:Licensing
+Wikimedia Commons references, individual authors, licences and file pages are listed in atelier/credits.json. Matched via Wikidata and English Wikipedia article metadata. Images are used in development for palette and edge-spacing studies. No photographs or textures extracted from photographs are bundled.
+Model geometry and details are artistic interpretations. No endorsement by the named institutions or photographers is implied.
+
+World Heritage subjects · Web 0.11
+France · © IGN, LiDAR HD MNS & MNT (0.5 m), Géoplateforme, Licence Ouverte / Open Licence 2.0. https://geoservices.ign.fr/lidarhd https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+Netherlands · Actueel Hoogtebestand Nederland (AHN), DTM / DSM 0.5 m via PDOK, https://www.ahn.nl/open-data .
+See subjects/index.json for the specific service requests and the CRS. Heightfields resampled, filtered and triangulated. Roof material and facade details are illustrative. Other sites use the DEM, land cover and footprint sources above.
+Development only · Depth Anything V2 Small (Apache 2.0), https://huggingface.co/depth-anything/Depth-Anything-V2-Small . The network weights, private review point clouds, photos and pixel maps are not shipped.
+Site-specific architectural studies rely on footprint and elevation data where available. Unobserved surfaces and ornament are drawn by interpretation. Sources and limitations are documented in docs/12-subjects.md in the project.
+
+Kloofendal 48d Partly Cloudy (Pure Sky), Poly Haven, CC0 1.0. https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+Surface micro-normal and roughness derived from Rock Face 03 (credits above).

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "source": "pipeline/blender/atlas_landmarks.py",
+  "files": {
+    "eiffel-tower.mesh": {
+      "bytes": 276996,
+      "sha256": "d1768f064db6a5b19464e8efbfc4dc8c2642dc0900b38504cb0c6f16931a57fc",
+      "triangles": 3900
+    },
+    "colosseum.mesh": {
+      "bytes": 1204428,
+      "sha256": "cb978c4af7ad3ffb6f550b8724bb1e40529484d7b4a6d7488439762d8e0b9eb6",
+      "triangles": 16728
+    },
+    "aiguille-station.mesh": {
+      "bytes": 195276,
+      "sha256": "6e29650652266107cab9a852c8fbdb667ba447213fefa4c4a6d98285df5d35a1",
+      "triangles": 2664
+    },
+    "aiguille-gondola.mesh": {
+      "bytes": 30252,
+      "sha256": "d9b7d83149c2f8ade775f9895112210048e7edcc1c1a9ff56708e1d91b964120",
+      "triangles": 432
+    },
+    "aiguille-granite.mesh": {
+      "bytes": 743136,
+      "sha256": "51f05f1347a2d4c12d95fad6209e49390e16aac9788297508ffae7dccd32acbc",
+      "triangles": 30590
+    }
+  }
+}

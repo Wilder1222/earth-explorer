@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "world": {
+    "width": 2160,
+    "height": 1080,
+    "controls": {
+      "Everest region": {
+        "lon": 86.925,
+        "lat": 27.988,
+        "meters": 5826
+      },
+      "Mariana Trench region": {
+        "lon": 142.2,
+        "lat": 11.35,
+        "meters": -9131
+      },
+      "Mid Atlantic": {
+        "lon": -35,
+        "lat": 0,
+        "meters": -4526
+      },
+      "Sahara": {
+        "lon": 10,
+        "lat": 23,
+        "meters": 754
+      },
+      "Antarctic Plateau": {
+        "lon": 0,
+        "lat": -89,
+        "meters": 2723
+      }
+    },
+    "forestClusters": 2356,
+    "forestPlacement": "inferred from NASA color and DEM",
+    "cumulus": [
+      {
+        "vertices": 3700,
+        "triangles": 7396
+      },
+      {
+        "vertices": 3118,
+        "triangles": 6228
+      },
+      {
+        "vertices": 3156,
+        "triangles": 6308
+      }
+    ],
+    "rasterMeters": "little-endian signed int16; EPSG:4326 pixel centers"
+  },
+  "alps": {
+    "width": 1536,
+    "height": 1184,
+    "bounds": [
+      6.105,
+      45.69,
+      7.125,
+      46.235
+    ],
+    "rasterMeters": "little-endian int16; original and visual surface planes; EPSG:4326 pixel centers",
+    "minMeters": 352,
+    "maxMeters": 4804,
+    "elevationSource": "Copernicus DEM GLO-30",
+    "landCoverSource": "ESA WorldCover 2021 v200",
+    "forestPixels": 868836,
+    "lakePixels": 18975,
+    "lakesInCrop": 171
+  },
+  "sources": {
+    "etopo-global.tif": {
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif",
+      "reference": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+      "credit": "NOAA NCEI, ETOPO 2022 v1, global ice surface, 60 arc seconds",
+      "license": "CC0-1.0",
+      "sha256": "9d27d4b8ea8e76977e2988bca667d7c8fa68b927355feffcddd6b4875a7fd08e",
+      "retrievedOn": "2026-12-04"
+    },
+    "blue-marble.jpg": {
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/july/world.200407.3x5400x2700.jpg",
+      "reference": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/",
+      "credit": "NASA Earth Observatory / Reto Stockli, Blue Marble Next Generation base map, July 2004",
+      "license": "NASA Media Usage Guidelines (https://www.nasa.gov/nasa-brand-center/images-and-media/)",
+      "sha256": "f55226d46d27e05511f2118dc6aa24f5dbf9b6b2cddc87cc6e0e7dd067c00b11",
+      "retrievedOn": "2026-12-04"
+    },
+    "copdem-N45_00_E006.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E006_00_DEM/Copernicus_DSM_COG_10_N45_00_E006_00_DEM.tif",
+      "reference": "https://registry.opendata.aws/copernicus-dem/",
+      "credit": "Copernicus DEM GLO-30 Public, AWS COG distribution",
+      "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "sha256": "c33ccb8ac9641eaeefe65585f8ae715bba023ed350ceeea4d198712ddab44bce",
+      "retrievedOn": "2026-12-04"
+    },
+    "copdem-N45_00_E007.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E007_00_DEM/Copernicus_DSM_COG_10_N45_00_E007_00_DEM.tif",
+      "reference": "https://registry.opendata.aws/copernicus-dem/",
+      "credit": "Copernicus DEM GLO-30 Public, AWS COG distribution",
+      "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "sha256": "638c155dd9a5f0b7ee818146def740093da33cee4606071b2bbf7ce3fa00ab95",
+      "retrievedOn": "2026-12-04"
+    },
+    "copdem-N46_00_E006.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N46_00_E006_00_DEM/Copernicus_DSM_COG_10_N46_00_E006_00_DEM.tif",
+      "reference": "https://registry.opendata.aws/copernicus-dem/",
+      "credit": "Copernicus DEM GLO-30 Public, AWS COG distribution",
+      "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "sha256": "43372378d9fdbcba2d8acd6a2b58c8a0d19ba7d2d49e16297bc48d9365f26493",
+      "retrievedOn": "2026-12-04"
+    },
+    "copdem-N46_00_E007.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N46_00_E007_00_DEM/Copernicus_DSM_COG_10_N46_00_E007_00_DEM.tif",
+      "reference": "https://registry.opendata.aws/copernicus-dem/",
+      "credit": "Copernicus DEM GLO-30 Public, AWS COG distribution",
+      "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "sha256": "426e3d1492d94e4f23d444843f852ff5be675da5c4c14e661b5642006864047d",
+      "retrievedOn": "2026-12-04"
+    },
+    "worldcover-alps.tif": {
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45E006_Map.tif",
+      "reference": "https://esa-worldcover.org/en/data-access",
+      "credit": "ESA WorldCover 10 m 2021 v200, N45E006",
+      "license": "CC-BY-4.0",
+      "sha256": "9d4d371430b1aaec777228df59616cb503a9b62fe192c1de855036c43b07e75d",
+      "retrievedOn": "2026-12-04"
+    }
+  },
+  "files": {
+    "alps-color.jpg": {
+      "sha256": "43d2fbdf470096f7aa7e7d223f2a964a6cbd0ff855bb4790c05b1ac318b059b6",
+      "bytes": 879171
+    },
+    "alps-cover.u8": {
+      "sha256": "c94f89a1dee862fff059966dc0def84ed60b7f05983070a9cc749b914346d2dc",
+      "bytes": 1818624
+    },
+    "alps-height.i16": {
+      "sha256": "088304795309756e83cbc83b84a92e9d6e8995af3d00355365252cf43088c7f8",
+      "bytes": 7274496
+    },
+    "alps-lakes.png": {
+      "sha256": "90a07d9958feaf92266bb94c6e42b3ce3919a76e2c47d9970e701ad905ad12a2",
+      "bytes": 7280
+    },
+    "alps-normal.png": {
+      "sha256": "d31b16ee4689532b780f263c9e2753aa6329dd5bb2f997ba7711be015c7a2999",
+      "bytes": 2454125
+    },
+    "cumulus-0.mesh": {
+      "sha256": "628bdcfbfa7416d8eee17594f646dfae64d6916a9827e32f7a3308eaecc07f7c",
+      "bytes": 147960
+    },
+    "cumulus-1.mesh": {
+      "sha256": "c847b653843dff1ac47f3e3641e728b9de789eb0dc8c3714f36b2c1801021845",
+      "bytes": 124632
+    },
+    "cumulus-2.mesh": {
+      "sha256": "64a9a7e94f5f9bfeb9045e8145c3dd9e267a89b43b8c3026f0edae31e92060f7",
+      "bytes": 126200
+    },
+    "world-color.jpg": {
+      "sha256": "40e410b31553b41496234fa24fe91de8a71c6763920069c8d994993f6b21d75a",
+      "bytes": 2085469
+    },
+    "world-forest.f32": {
+      "sha256": "8a02fd0874878443771574241e40d301c2ea9a1986dc9110db3edb23c16c2ef7",
+      "bytes": 47120
+    },
+    "world-height.i16": {
+      "sha256": "d528ccab52e4dba85dcde7006b0f88028e05bbbcc7996f101d178b3f49ce9626",
+      "bytes": 4665600
+    },
+    "world-surface.png": {
+      "sha256": "38fc0f4c22627b7e832ba3fcfc40bca75da499b315a8f94abbcfe672cf64f5c9",
+      "bytes": 1124896
+    }
+  }
+}

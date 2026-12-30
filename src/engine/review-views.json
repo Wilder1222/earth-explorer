@@ -1,0 +1,12 @@
+{
+  "frame": [1280, 720],
+  "globe": {"yaw": 0.39, "pitch": -0.42, "zoom": 1, "radiusFraction": 0.386},
+  "massif": {"yaw": -0.86, "pitch": 0.55, "zoom": 1.68, "lon": 6.841, "lat": 45.885, "targetY": 0.265, "radiusFraction": 0.238},
+  "station": {
+    "lon": 6.8875, "lat": 45.8789, "yaw": -2.59, "pitch": 0.46,
+    "zoom": 4.1, "verticalFovDeg": 23, "distanceInModelUnits": 2.35,
+    "targetBlenderLocal": [-0.105, -0.035, 0.05],
+    "keyDirectionBlender": [-5, -3.5, 6.5],
+    "landmarkVerticesBlender": {"antenna": [0.023, 0.017, 0.49], "upperRoof": [0.10275, -0.0424, 0.2965], "bridge": [-0.164, -0.053, 0.201]}
+  }
+}

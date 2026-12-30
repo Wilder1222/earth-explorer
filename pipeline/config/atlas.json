@@ -1,0 +1,51 @@
+{
+  "cloud_combined_8192.tif": {
+    "url": "https://eoimages.gsfc.nasa.gov/images/imagerecords/57000/57747/cloud_combined_8192.tif",
+    "mirror": "https://raw.githubusercontent.com/voltura/voltura-worlds/main/assets/orbit/earth-clouds-8192.tif",
+    "reference": "https://science.nasa.gov/earth/earth-observatory/the-blue-marble-true-color-global-imagery-at-1km-resolution/",
+    "credit": "NASA GSFC / Reto Stockli, Blue Marble clouds (2002)",
+    "license": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "retrievedOn": "2026-12-29",
+    "sha256": "d137775d8966ab8d443fd5126dc6e7ad72072bc1ed50555c5818d221735daf0f"
+  },
+  "BlackMarble_2016_01deg_gray.jpg": {
+    "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/144000/144897/BlackMarble_2016_01deg_gray.jpg",
+    "reference": "https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/",
+    "credit": "NASA Earth Observatory, Black Marble 2016",
+    "license": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+    "retrievedOn": "2026-12-29",
+    "sha256": "4d2158f59123dadf0696a1cf8909c45018a1de8d0daab40da04122a5aa7f27c6"
+  },
+  "everest.tif": {
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N27_00_E086_00_DEM/Copernicus_DSM_COG_10_N27_00_E086_00_DEM.tif",
+    "reference": "https://registry.opendata.aws/copernicus-dem/",
+    "credit": "Copernicus DEM GLO-30",
+    "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+    "retrievedOn": "2026-12-29",
+    "sha256": "4dfc87a0dec44a8a037164ddade45dd24bb53187176b5a14175c265bd6d20e76"
+  },
+  "Copernicus_DSM_COG_10_N27_00_E087_00_DEM.tif": {
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N27_00_E087_00_DEM/Copernicus_DSM_COG_10_N27_00_E087_00_DEM.tif",
+    "reference": "https://registry.opendata.aws/copernicus-dem/",
+    "credit": "Copernicus DEM GLO-30",
+    "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+    "retrievedOn": "2026-12-29",
+    "sha256": "66e9fb86f48e82b4d4338a130fcc170e282814f5f454ad1f6c0de88ea2fdc6a4"
+  },
+  "Copernicus_DSM_COG_10_N28_00_E086_00_DEM.tif": {
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_E086_00_DEM/Copernicus_DSM_COG_10_N28_00_E086_00_DEM.tif",
+    "reference": "https://registry.opendata.aws/copernicus-dem/",
+    "credit": "Copernicus DEM GLO-30",
+    "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+    "retrievedOn": "2026-12-29",
+    "sha256": "c13a224161a9fb9de14ea259a9f5dfa3c9d39f975c78c53b87e497c04b3c4b9c"
+  },
+  "Copernicus_DSM_COG_10_N28_00_E087_00_DEM.tif": {
+    "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N28_00_E087_00_DEM/Copernicus_DSM_COG_10_N28_00_E087_00_DEM.tif",
+    "reference": "https://registry.opendata.aws/copernicus-dem/",
+    "credit": "Copernicus DEM GLO-30",
+    "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+    "retrievedOn": "2026-12-29",
+    "sha256": "121a2baa9d5554ae1dda86d56d29a42a07ff75937040b37017266965aaeac6c3"
+  }
+}

@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>地球探索 · Earth Explorer</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./app.css" />
+    <link rel="stylesheet" href="./folio.css" />
+    <!--ASSET-MANIFEST-->
+  </head>
+  <body>
+    <canvas id="sky" aria-hidden="true"></canvas>
+    <main id="explorer" inert>
+      <canvas
+        id="globe"
+        tabindex="0"
+        aria-label="交互地球，拖动旋转，滚轮或双指缩放，点击测读。可用方向键、加减号和 Home。"
+      ></canvas>
+      <div id="pins"></div>
+      <div id="cartography"></div>
+      <div id="sample-marker" hidden></div>
+      <div class="shade"></div>
+      <header>
+        <button id="home" title="返回手绘山谷" class="brand">
+          <svg viewBox="0 0 48 48" aria-hidden="true">
+            <g transform="rotate(-31 24 24)">
+              <circle cx="24" cy="24" r="17.5" />
+              <ellipse cx="24" cy="24" rx="8.7" ry="17.5" />
+              <path d="M8 17Q24 24 40 17M7 28Q24 35 41 28" />
+              <path d="M7 19C-9 28 3 33 24 28S56 13 41 15" stroke-width="2" />
+            </g>
+          </svg>
+          <span>地球探索<small>EARTH EXPLORER</small></span>
+        </button>
+        <button id="voyage" aria-pressed="false" title="飞向太空，穿过勃朗峰山谷，抵达阿尔沃河岸">
+          <svg viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M6 3 17 10 6 17Z" />
+            <rect x="4" y="4" width="12" height="12" rx="1" />
+          </svg>
+          <span>漫游山谷</span>
+        </button>
+        <div id="search-box" class="glass">
+          <i data-icon="search"></i
+          ><input
+            id="search"
+            maxlength="120"
+            type="search"
+            placeholder="搜索地名或输入纬度, 经度"
+            autocomplete="off"
+            aria-label="搜索全球地名或输入经纬度"
+            aria-controls="results"
+            aria-expanded="false"
+          /><kbd>/</kbd>
+          <section id="results" class="sheet" hidden></section>
+        </div>
+        <nav>
+          <button
+            id="heritage-open"
+            class="glass passport"
+            data-panel="heritage"
+            title="世界遗产与地标"
+            aria-label="世界遗产与地标"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="19"
+              height="19"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M2 8 12 3 22 8v1H2zM3 19h18M2 22h20M5 11v6m4.7-6v6m4.6-6v6m4.7-6v6" /></svg
+            ><span>世界遗产</span>
+          </button>
+          <button class="glass passport" data-panel="book" title="探索护照">
+            <i data-icon="passport"></i><span>探索护照</span><strong id="count">0</strong>
+          </button>
+          <button class="circle glass" id="full" aria-label="全屏" title="全屏">
+            <i data-icon="full"></i>
+          </button>
+        </nav>
+      </header>
+      <section id="story" aria-live="polite">
+        <button id="view-world" hidden><i data-icon="left"></i>飞向太空</button>
+        <button id="catalog" data-panel="guide" class="kicker">
+          <i data-icon="compass"></i><span id="section-label">地貌漫游</span><i data-icon="down"></i>
+        </button>
+        <h1 id="place">勃朗峰山谷</h1>
+        <div id="latin">Mont Blanc · Haute-Savoie</div>
+        <p id="detail"></p>
+        <dl id="readout" hidden>
+          <div>
+            <dt>经纬度</dt>
+            <dd><span id="latitude"></span>　<span id="longitude"></span></dd>
+          </div>
+          <div>
+            <dt>高程采样</dt>
+            <dd id="altitude"></dd>
+          </div>
+        </dl>
+        <select id="components" aria-label="选择遗产组成地点" hidden></select>
+        <div id="study-links">
+          <a id="landmark-source" target="_blank" rel="noreferrer" hidden></a>
+          <button id="study-open" hidden aria-haspopup="dialog"><i data-icon="profile"></i>模型手记</button>
+        </div>
+        <div id="actions">
+          <button id="enter" class="primary"><span>飞向地表</span><i data-icon="arrow"></i></button>
+
+          <button id="inspect-place" class="primary" hidden></button>
+          <button id="trace" class="glass" hidden><i data-icon="profile"></i>地形剖面</button>
+          <button id="dismiss" class="circle glass" aria-label="关闭测读" title="关闭测读" hidden>
+            <i data-icon="close"></i>
+          </button>
+        </div>
+        <div id="pager">
+          <button id="prev" class="glass circle" aria-label="上一处"><i data-icon="left"></i></button>
+          <button id="next" class="glass circle" aria-label="下一处"><i data-icon="right"></i></button>
+          <span id="current">01</span>
+          <div><b id="progress"></b></div>
+          <span id="total">10</span>
+        </div>
+        <div id="local-sites"></div>
+      </section>
+      <div class="tools">
+        <button class="glass circle" data-panel="settings" title="图层与光照" aria-label="图层与光照">
+          <i data-icon="layers"></i>
+        </button>
+        <button class="glass circle" id="auto" title="自动环绕" aria-label="自动环绕" aria-pressed="false">
+          <i data-icon="orbit"></i>
+        </button>
+        <div class="glass zoom">
+          <button id="zoom-in" title="放大" aria-label="放大"><i data-icon="plus"></i></button>
+          <input
+            type="range"
+            id="dolly"
+            aria-label="连续缩放"
+            title="拖动滑块，从太空连续缩放到地表"
+            min="0"
+            max="1000"
+            step="1"
+            value="50"
+          />
+          <button id="zoom-out" title="缩小" aria-label="缩小"><i data-icon="minus"></i></button>
+        </div>
+        <button class="circle glass" id="reset" aria-label="复位" title="复位">
+          <i data-icon="target"></i>
+        </button>
+      </div>
+      <div id="telemetry"><span id="distance"></span><span id="hint">滚轮缩放 · 右拖环视</span></div>
+      <div id="credits">
+        <a href="./assets/LICENSE-NOTES.txt" target="_blank" rel="noreferrer">UNESCO</a> ·
+        <a href="https://overturemaps.org/" target="_blank" rel="noreferrer">Overture Maps</a> ·
+        <a href="https://openfreemap.org" target="_blank" rel="noreferrer">OpenFreeMap</a> ·
+        <a href="https://www.openmaptiles.org" target="_blank" rel="noreferrer">© OpenMapTiles</a> ·
+        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer"
+          >© OpenStreetMap contributors</a
+        >　
+        <a href="./assets/LICENSE-NOTES.txt" target="_blank"
+          >NASA · NOAA · Copernicus · ESA WorldCover · Mapzen · IGN</a
+        >　<a href="https://s2maps.eu" target="_blank" rel="noreferrer">Sentinel-2 cloudless</a>
+        by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 &amp; 2017)
+      </div>
+      <div class="bottom">
+        <button id="random"><i data-icon="shuffle"></i>随机发现</button>
+        <div id="styles" class="glass" role="group" aria-label="地球模式">
+          <button data-style="orbit" aria-pressed="true"><i data-icon="globe"></i>卫星地球</button>
+          <button data-style="mini"><i data-icon="mountain"></i>手绘地球</button>
+          <button data-style="depth"><i data-icon="contour"></i>高程海深</button>
+        </div>
+        <div id="legend" hidden><span>−10,000</span><b></b><span>+6,000 m</span></div>
+        <button id="help" data-panel="info"><i data-icon="help"></i><span>操作与数据</span></button>
+      </div>
+      <aside class="sheet" id="drawer" hidden>
+        <button class="circle" id="close-panel" aria-label="关闭面板"><i data-icon="close"></i></button>
+        <section id="settings" hidden>
+          <h2>图层与光照</h2>
+          <div id="sun-box">
+            <label for="sun">模拟光照 · 相对视角 <span id="angle"></span></label>
+            <input type="range" id="sun" min="0" max="175" step="1" value="46" />
+            <div class="presets">
+              <button data-angle="8">日照</button><button data-angle="78">晨昏</button
+              ><button data-angle="158">夜色</button>
+            </div>
+          </div>
+          <label id="scale-field"
+            >地形起伏
+            <select id="height-scale"></select
+          ></label>
+          <label
+            >俯仰角<input id="pitch" aria-label="近地俯仰角" type="range" min="0" max="86" value="68"
+          /></label>
+          <label>地貌标注<input type="checkbox" id="labels" checked /></label>
+          <label>云雾<input type="checkbox" id="cloud-layer" checked /></label>
+          <label>三维植被<input type="checkbox" id="forest-layer" checked /></label>
+          <label>环境动态<input type="checkbox" id="weather-motion" /></label>
+          <p id="scene-detail"></p>
+        </section>
+        <section id="heritage" hidden>
+          <h2>世界遗产与地标</h2>
+          <div id="heritage-types" role="group" aria-label="遗产分类"></div>
+          <input
+            id="heritage-query"
+            type="search"
+            maxlength="100"
+            autocomplete="off"
+            placeholder="按名称、国家或编号查找"
+            aria-label="筛选遗产与地标"
+          />
+          <div class="atlas-toolbar">
+            <span id="heritage-status" aria-live="polite"></span
+            ><button id="heritage-near" aria-pressed="false">离我最近</button>
+          </div>
+          <div id="heritage-items"></div>
+          <div class="atlas-toolbar">
+            <button id="heritage-back">上一页</button
+            ><a href="https://data.unesco.org/explore/dataset/whc001/" target="_blank" rel="noreferrer"
+              >UNESCO · 名录 ↗</a
+            ><button id="heritage-more">下一页</button>
+          </div>
+        </section>
+        <section id="guide" hidden>
+          <h2>全球图鉴</h2>
+          <div id="destinations"></div>
+          <h3>地标导览</h3>
+          <div id="landmark-guide"></div>
+        </section>
+        <section id="book" hidden>
+          <h2>探索护照</h2>
+          <p id="stats"></p>
+          <div class="presets">
+            <button id="export">导出存档</button>
+            <label class="import"
+              >导入存档<input id="import" type="file" accept=".json,application/json"
+            /></label>
+          </div>
+          <div id="visited"></div>
+        </section>
+        <section id="info" hidden>
+          <h2>探索指南</h2>
+          <p>
+            点击「漫游山谷」可从太空俯冲至阿尔沃河，随时拖动或滚动接管镜头。左拖移动，右拖或按 Shift
+            拖动环视和俯仰，滚轮或双指缩放。单击地表测读，双击飞近。按 / 搜索，H 隐藏或恢复界面，方向键移动，+
+            − 缩放，Home 复位，Esc 返回。
+          </p>
+          <h3>地理数据</h3>
+          <p id="source-description"></p>
+          <p>
+            手绘模式用纸质地名牌标出山峰、聚落和景点。全球建筑、河湖、道路及地表覆盖由 OpenFreeMap 提供，来自
+            OpenStreetMap。楼高与外观可能为估算值，覆盖因地而异。选择「在全球查找」时会将搜索词发送给
+            Photon。红顶小屋、旗帜与小径是示意符号，河道宽度随视距变化。地形采用球面近似。高程是栅格采样值，比例仅影响显示。阿尔卑斯林带基于
+            WorldCover，巴黎树位来自市政数据，其他区域结合地图林地与卫星颜色推测。河道整形、树冠、建筑立面、地标模型和光照均为可视化近似。
+          </p>
+          <p>国家和地区采用 Natural Earth 简化样本，版本未核验。小岛、边界和争议地区的结果仅供演示。</p>
+          <a href="./assets/LICENSE-NOTES.txt" target="_blank">数据与署名 ↗</a>
+          <p><span id="mode"></span><br /><span id="backend"></span></p>
+        </section>
+      </aside>
+      <div id="profile" class="sheet" hidden>
+        <div>
+          <strong>东西向剖面</strong><output id="trace-value"></output
+          ><button aria-label="关闭剖面" id="end-trace"><i data-icon="close"></i></button>
+        </div>
+        <canvas id="chart" aria-label="高程曲线，左右移动指针查看各点" tabindex="0"></canvas>
+        <div id="range"></div>
+        <label
+          >北<input id="row" aria-label="剖面南北位置" type="range" min="0" max="100" value="50" />南</label
+        >
+      </div>
+    </main>
+    <div id="status" role="status">正在载入地形</div>
+    <script type="module" src="./app.js"></script>
+    <dialog id="study" aria-labelledby="study-title">
+      <form method="dialog"><button aria-label="关闭手记" autofocus>×</button></form>
+      <small id="study-kind"></small>
+      <h2 id="study-title"></h2>
+      <p id="study-geometry"></p>
+      <p id="study-cover"></p>
+      <section id="study-paint">
+        <div id="study-colors"></div>
+        <p id="study-photo"></p>
+        <a id="study-credit" rel="noreferrer" target="_blank"></a>
+        <small id="study-author"></small>
+      </section>
+    </dialog>
+  </body>
+</html>

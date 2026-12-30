@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "sources": {
+    "etopo-global.tif": {
+      "url": "https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/60s/60s_surface_elev_gtif/ETOPO_2022_v1_60s_N90W180_surface.tif",
+      "reference": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+      "credit": "NOAA NCEI, ETOPO 2022 v1, global ice surface, 60 arc seconds",
+      "license": "CC0-1.0",
+      "sha256": "9d27d4b8ea8e76977e2988bca667d7c8fa68b927355feffcddd6b4875a7fd08e",
+      "retrievedOn": "2026-12-04"
+    },
+    "blue-marble.jpg": {
+      "url": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/bmng/bmng-base/july/world.200407.3x5400x2700.jpg",
+      "reference": "https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-map/",
+      "credit": "NASA Earth Observatory / Reto Stockli, Blue Marble Next Generation base map, July 2004",
+      "license": "NASA Media Usage Guidelines (https://www.nasa.gov/nasa-brand-center/images-and-media/)",
+      "sha256": "f55226d46d27e05511f2118dc6aa24f5dbf9b6b2cddc87cc6e0e7dd067c00b11",
+      "retrievedOn": "2026-12-04"
+    },
+    "copdem-N45_00_E006.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E006_00_DEM/Copernicus_DSM_COG_10_N45_00_E006_00_DEM.tif",
+      "reference": "https://registry.opendata.aws/copernicus-dem/",
+      "credit": "Copernicus DEM GLO-30 Public, AWS COG distribution",
+      "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "sha256": "c33ccb8ac9641eaeefe65585f8ae715bba023ed350ceeea4d198712ddab44bce",
+      "retrievedOn": "2026-12-04"
+    },
+    "copdem-N45_00_E007.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N45_00_E007_00_DEM/Copernicus_DSM_COG_10_N45_00_E007_00_DEM.tif",
+      "reference": "https://registry.opendata.aws/copernicus-dem/",
+      "credit": "Copernicus DEM GLO-30 Public, AWS COG distribution",
+      "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "sha256": "638c155dd9a5f0b7ee818146def740093da33cee4606071b2bbf7ce3fa00ab95",
+      "retrievedOn": "2026-12-04"
+    },
+    "copdem-N46_00_E006.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N46_00_E006_00_DEM/Copernicus_DSM_COG_10_N46_00_E006_00_DEM.tif",
+      "reference": "https://registry.opendata.aws/copernicus-dem/",
+      "credit": "Copernicus DEM GLO-30 Public, AWS COG distribution",
+      "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "sha256": "43372378d9fdbcba2d8acd6a2b58c8a0d19ba7d2d49e16297bc48d9365f26493",
+      "retrievedOn": "2026-12-04"
+    },
+    "copdem-N46_00_E007.tif": {
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N46_00_E007_00_DEM/Copernicus_DSM_COG_10_N46_00_E007_00_DEM.tif",
+      "reference": "https://registry.opendata.aws/copernicus-dem/",
+      "credit": "Copernicus DEM GLO-30 Public, AWS COG distribution",
+      "license": "https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf",
+      "sha256": "426e3d1492d94e4f23d444843f852ff5be675da5c4c14e661b5642006864047d",
+      "retrievedOn": "2026-12-04"
+    },
+    "worldcover-alps.tif": {
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N45E006_Map.tif",
+      "reference": "https://esa-worldcover.org/en/data-access",
+      "credit": "ESA WorldCover 10 m 2021 v200, N45E006",
+      "license": "CC-BY-4.0",
+      "sha256": "9d4d371430b1aaec777228df59616cb503a9b62fe192c1de855036c43b07e75d",
+      "retrievedOn": "2026-12-04"
+    }
+  }
+}

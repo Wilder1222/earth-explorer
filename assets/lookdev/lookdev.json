@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "version": "scans-1",
+  "sources": [
+    "fir_tree_01",
+    "tree_small_02",
+    "rock_face_03",
+    "rock_moss_set_01"
+  ],
+  "license": "CC0-1.0",
+  "sourceLock": "pipeline/config/lookdev-sources.json",
+  "canopySpans": {
+    "fir": 1.12,
+    "broadleaf": 1.37927
+  },
+  "files": {
+    "canopy-atlas.png": {
+      "bytes": 440175,
+      "sha256": "43f7798bec85b7773e536fd35db3bb8517570f25035871884b65c1472de0411b"
+    },
+    "rock-grain.jpg": {
+      "bytes": 343968,
+      "sha256": "73ce44fbb84eac02d2f8daf5d59e7fb7c627afbd32237947074c7f524fd3ec49"
+    },
+    "shore-stone-0.mesh": {
+      "bytes": 137288,
+      "sha256": "dc7b9ade38e800633c05977fdb7aa3cece8ac72f66e35f70c9c17acb130faab1"
+    },
+    "shore-stone-1.mesh": {
+      "bytes": 62312,
+      "sha256": "8d2043bd555b2271bc8346d4590fb5616212d42e526dffa4ad2bb5046f77e337"
+    },
+    "shore-stone-2.mesh": {
+      "bytes": 206408,
+      "sha256": "6e1b7eb3320c18e2a7f377260e0d999ad9b08c030aff027f110fc56568f38cd8"
+    },
+    "shore-stone.jpg": {
+      "bytes": 216241,
+      "sha256": "0b744581d453303b2bad187b08c8f11e452cf6f60bd42b9e737aa3f559cf8772"
+    }
+  }
+}
